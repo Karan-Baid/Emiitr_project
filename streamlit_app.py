@@ -3,7 +3,7 @@ import json
 from src.pipeline import MedicalNLPPipeline
 
 st.set_page_config(
-    page_title="Medical NLP System",
+    page_title="Physician Notetaker",
     page_icon="🏥",
     layout="wide"
 )
@@ -16,7 +16,7 @@ def load_pipeline():
 pipeline = load_pipeline()
 
 # Title and Layout
-st.title("🏥 Medical NLP System")
+st.title("🏥 Physician Notetaker")
 st.markdown("Analyze medical conversations to generate **Summaries**, **Sentiment Analysis**, and **SOAP Notes**.")
 
 # Sidebar
