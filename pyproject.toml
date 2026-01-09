@@ -1,0 +1,19 @@
+[project]
+name = "medical-nlp-system"
+version = "0.1.0"
+description = "AI system for medical transcription, NLP-based summarization, and sentiment analysis"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-groq>=0.2.1",
+    "langchain>=0.3.13",
+    "langchain-core>=0.3.28",
+    "spacy>=3.8.3",
+    "scispacy>=0.5.5",
+    "transformers>=4.47.1",
+    "torch>=2.5.1",
+    "python-dotenv>=1.0.1",
+    "jupyter>=1.1.1",
+    "scikit-learn>=1.6.1",
+    "nltk>=3.9.1",
+]
