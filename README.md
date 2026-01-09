@@ -1,4 +1,4 @@
-# Medical NLP System
+# Physician Notetaker
 
 A system for analyzing physician-patient conversations to extract medical entities, generate summaries, analyze sentiment, and create SOAP notes.
 
